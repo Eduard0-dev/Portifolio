@@ -490,6 +490,10 @@ textarea {
   background: linear-gradient(135deg, #2a78d6, #7a5cf0);
 }
 
+.gradient-7 {
+  background: linear-gradient(135deg, #1240e0, #5b7cff);
+}
+
 .more-projects {
   grid-column: 1 / -1;
   justify-self: center;
